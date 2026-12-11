@@ -1,9 +1,0 @@
-# Settings: https://github.com/pedrocatalao/github-cool-readme#settings
-user: emataa
-count:
-  private: true
-  orgs: true
-look:
-  style: classic
-  color: github
-  background: none
